@@ -28,8 +28,8 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://download.kde.org/stable/plasma/6.8.3/plasma-activities-6.8.3.tar.xz
-        sha256: bdd3c491e74a2c4b1afa3c8074edfbf8b024b6584c945e56ed9f3a28254c80f1
+        url: https://download.kde.org/stable/plasma/6.8.4/plasma-activities-6.8.4.tar.xz
+        sha256: 95b6b1c64b0d4f4d0af56bffacf65477620d1320bc6ff2af8c41af93e71e5c01
         x-checker-data:
           type: anitya
           project-id: 8761
@@ -41,8 +41,8 @@ modules:
       - "-DBUILD_TESTING=OFF"
     sources:
       - type: archive
-        url: https://download.kde.org/stable/plasma/6.8.3/libplasma-6.8.3.tar.xz
-        sha256: 76f081f2d96c7dccf1f29fa0a301572d0115b0c5bec1b32ede0fea4a45c254c4
+        url: https://download.kde.org/stable/plasma/6.8.4/libplasma-6.8.4.tar.xz
+        sha256: 2d935997e8475a825b7e47f48dfe47eee82e097c56f28e970951d46eb3e96254
         x-checker-data:
           type: anitya
           project-id: 8761
@@ -79,8 +79,8 @@ modules:
       - -DENABLE_KAUTH_HELPER=OFF
     sources:
       - type: archive
-        url: https://download.kde.org/stable/plasma/6.8.3/libksysguard-6.8.3.tar.xz
-        sha256: a44aa32511a1ce842e8c6adac972f268d662d736650cff6c86360112c4dd2681
+        url: https://download.kde.org/stable/plasma/6.8.4/libksysguard-6.8.4.tar.xz
+        sha256: 3e74b305d1b6a649ccd1184d6c9222cc7f4365c1d01b0369114573b9b761fbea
         x-checker-data:
           type: anitya
           project-id: 8761
@@ -90,8 +90,8 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://download.kde.org/stable/plasma/6.8.3/plasma5support-6.8.3.tar.xz
-        sha256: e97329a0b0d200df15ec30cbf14c8572c72869eef65629a96e8cb3706361d105
+        url: https://download.kde.org/stable/plasma/6.8.4/plasma5support-6.8.4.tar.xz
+        sha256: 85004fe6883270e3ed319c64671f81f5cb96d6adee6b7ef94f9f5e528ad03a1b
         x-checker-data:
           type: anitya
           project-id: 8761
@@ -102,8 +102,8 @@ modules:
     builddir: true
     sources:
       - type: archive
-        url: https://download.kde.org/stable/plasma/6.8.3/plasma-sdk-6.8.3.tar.xz
-        sha256: 2b3a4f2e9afd4cfa25398ad697b29612d03d68e3dcbd30b66e505dfa1ec886cc
+        url: https://download.kde.org/stable/plasma/6.8.4/plasma-sdk-6.8.4.tar.xz
+        sha256: 83bd05bb64d8daaaddf8cb99e09d551a84564b5d23a1bae44f6872fe211e763d
         x-checker-data:
           type: anitya
           project-id: 8761
